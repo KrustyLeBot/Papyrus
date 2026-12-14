@@ -84,7 +84,7 @@
         {#if doc.status === 'password_required' || doc.status === 'missing'}
           <div class="paper"><div class="muted note">Aperçu indisponible.</div></div>
         {:else if canFrame}
-          <iframe title="Aperçu de {doc.title}" src="{fileUrl}#toolbar=1&navpanes=0"></iframe>
+          <iframe title="Aperçu de {doc.title}" src="{fileUrl}#toolbar=1&navpanes=0&view=FitH"></iframe>
         {:else if isImage}
           <img class="img" src={fileUrl} alt="Aperçu de {doc.title}" />
         {:else}
@@ -174,7 +174,7 @@
   .acts { margin-left: auto; display: flex; gap: 8px; }
   .body { display: flex; flex-wrap: wrap; flex: 1; }
   .preview { flex: 999 1 520px; min-width: 0; background: var(--bg); padding: 20px; display: flex; justify-content: center; }
-  iframe { width: 100%; max-width: 900px; min-height: 78vh; border: 1px solid var(--border); border-radius: 4px; background: var(--paper); }
+  iframe { width: 100%; min-height: 78vh; border: 1px solid var(--border); border-radius: 4px; background: var(--paper); }
   .img { max-width: 100%; max-height: 82vh; object-fit: contain; align-self: flex-start; border-radius: 4px; border: 1px solid var(--border); background: var(--paper); }
   .paper { background: var(--paper); color: #1B1340; width: 100%; max-width: 760px; padding: 28px 32px; border-radius: 4px; align-self: flex-start; }
   .paper pre { white-space: pre-wrap; font: 13px/1.6 var(--mono); margin: 12px 0 0; }
